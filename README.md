@@ -5,7 +5,7 @@ Proje bilgisi burada **yoktur**; her projenin hafızası kendi reposunda durur (
 
 ## Kurulum
 ```bash
-git clone https://github.com/<kullanıcı>/claude-ekip ~/claude-ekip && bash ~/claude-ekip/install.sh
+git clone https://github.com/Etesien-lab/claude-ekip ~/claude-ekip && bash ~/claude-ekip/install.sh
 ```
 - Her şeyi `~/.claude/` içine kurar → o makinedeki **bütün** projelerde geçerli.
 - Tekrar çalıştırmak güvenli (günceller). Mevcut `settings.json` ve `CLAUDE.md` silinmez, birleştirilir; yedeği `~/.claude/*.yedek-*`.
