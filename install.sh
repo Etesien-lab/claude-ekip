@@ -38,8 +38,8 @@ jq -s '
       (($cur.hooks.PreToolUse // []) | map(select((.hooks // []) | map(.command) | any(test("gizli-koruma")) | not)))
       + $add.hooks.PreToolUse )
 ' "$S.yedek-$STAMP" "$SRC/settings.ekip.json" > "$S"
-ls "$DST"/settings.json.yedek-* 2>/dev/null | sort | head -n -3 | xargs -r rm -f   # son 3 yedeği tut
-ls "$DST"/CLAUDE.md.yedek-* 2>/dev/null | sort | head -n -3 | xargs -r rm -f
+ls "$DST"/settings.json.yedek-* 2>/dev/null | sort | head -n -3 | xargs -r rm -f || true   # son 3 yedeği tut
+ls "$DST"/CLAUDE.md.yedek-* 2>/dev/null | sort | head -n -3 | xargs -r rm -f || true
 
 echo "claude-ekip kuruldu → $DST"
 echo "  uzmanlar: $(ls "$SRC"/agents | sed 's/\.md//' | tr '\n' ' ')"

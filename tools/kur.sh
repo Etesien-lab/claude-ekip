@@ -3,6 +3,7 @@
 # Sürümler sabittir; indirilen dosyalar resmi SHA-256 listesiyle doğrulanır.
 # Proje dosyalarına dokunmaz. Kurulum yeri: ~/.local/bin ve ~/.cache/claude-ekip-semgrep-rules
 set -euo pipefail
+export SEMGREP_ENABLE_VERSION_CHECK=0 SEMGREP_SEND_METRICS=off
 GITLEAKS_VERSION=8.30.1
 OSV_VERSION=2.8.0
 SEMGREP_VERSION=1.189.0
